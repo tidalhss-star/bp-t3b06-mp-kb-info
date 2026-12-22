@@ -1,5 +1,13 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://t3b06-mp-kb-info.maphoshirts.com/sitemap.xml
+
 Sitemap: https://mapo-room-song.maphoshirts.com/sitemap.xml
 Sitemap: https://mapo-room-song.maphoshirts.com/sitemap-pages.xml
